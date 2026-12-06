@@ -1,0 +1,10 @@
+Website (HTTPS): https://qbtv.freedev.app
+Last commit ID: <WRITE HERE>
+Repository link: <WRITE HERE>
+AI tool: Claude (Anthropic)
+Launch date: 2026-12-06
+Login: no login on the site
+Problems:
+- Free hosting can be slow.
+- No contact form, only an email link.
+- I tested only on my own devices.

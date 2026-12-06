@@ -1,6 +1,6 @@
 Website (HTTPS): https://qbtv.freedev.app
 Last commit ID: <WRITE HERE>
-Repository link: <WRITE HERE>
+Repository link: <https://github.com/erke2028/Kabetova-Akerke>
 AI tool: Claude (Anthropic)
 Launch date: 2026-12-06
 Login: no login on the site
